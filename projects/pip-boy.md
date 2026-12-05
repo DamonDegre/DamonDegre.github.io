@@ -11,8 +11,6 @@
     "goal": "To create a fully functional wearable computer with custom features",
     "features": ["Cassete player", "3 Buttons", "2 Dials", "Thermometer", "Display", "GPS"],
     "materials": ["Raspberry Pi", "Cardboard", "2 rotary encoders", "Gutted cassette player", "4in LCD IPS Display"],
-    "tools": ["Knife"]
+    "tools": ["Utility knife"]
 }
 ---
-# 12 June 2026
-This is just filler
